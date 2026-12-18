@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moneygeek-auto-insurance": {
+      "type": "http",
+      "url": "https://www.moneygeek.com/api/mcp/auto-insurance-flow/"
+    }
+  }
+}
