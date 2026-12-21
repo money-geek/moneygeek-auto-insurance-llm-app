@@ -1,7 +1,7 @@
 {
   "name": "moneygeek-auto-insurance",
   "displayName": "MoneyGeek Auto Insurance Match",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Compare car insurance matches from MoneyGeek's insurance partners with the same 5 answers as moneygeek.com.",
   "author": {
     "name": "MoneyGeek",
